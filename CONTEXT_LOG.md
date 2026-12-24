@@ -27,3 +27,7 @@
 ## 2026-12-24 16:19 UTC
 - **Prompt:** "Exisiting data !? I want the end model very small + i can get u some 10 hrs of podcasts"
 - **Context:** Evaluated 10h Telugu podcast dataset: great for fine-tuning a tiny (~5M-15M params, 10-25 MB INT8/ONNX) speaker-specific TTS model. Data prep (VAD split, denoise, diarize, Telugu transcript) runs fast on this VM; training takes ~12-30h on CPU vs ~1-2h on a free T4 GPU.
+
+## 2026-12-24 16:20 UTC
+- **Prompt:** "I dn wanna create another one that exists already innmarket of open source. I wanna do something that can be pitched has subscribe or sell market I wanna sell it as prudct make it more saas"
+- **Context:** Pitched 3 differentiated, sellable SaaS product ideas (avoiding commodity open-source clones): (1) Vernacular/Telugu Podcast-to-Shorts + Expressive Dubbing SaaS, (2) Vernacular Voice-Note-to-CRM/WhatsApp Agent for Indian SMBs, (3) Offline Micro-Model-in-a-PNG Cartridge SaaS for games/edge apps.

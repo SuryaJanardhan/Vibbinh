@@ -7,3 +7,7 @@
 ## 2026-12-24 06:54 UTC
 - **Prompt:** "/goal dn knw yet just wanna fine-tune or dev some small model frm scrRch whether this can be text based img based jev or something! Do proper research something tat touches my niche something crazy yet can be done inside ur vm without much prblm need evidence backend ones best one verbose very very low"
 - **Context:** Audited VM (4 vCPUs, 15 GiB RAM, 85 GiB disk, no GPU). Installed CPU PyTorch & benchmarked 1 Transformer step (`B=32, T=128, D=256`) at `0.301s` (~3.3 steps/s), proving 1M–3M param models train in ~5–10 min on CPU. Proposed 3 niche CPU-feasible from-scratch/fine-tune ideas.
+
+## 2026-12-24 16:14 UTC
+- **Prompt:** "Can we store a model full weights in 1 img !"
+- **Context:** Explained lossless PNG weight packing: 1 RGBA pixel = 4 bytes = 1 `float32` (or 4 `int8`) weight. A 1024x1024 RGBA PNG holds ~1M `float32` (~4M `int8`) weights; 2048x2048 holds ~4.2M `float32` (~16.7M `int8`).

@@ -15,3 +15,7 @@
 ## 2026-12-24 16:16 UTC
 - **Prompt:** "Y can't we fine-tune opensource model that can control our mobile ? Till to the end of each application?"
 - **Context:** Explained blockers for full mobile-control VLM fine-tuning in this VM (no GPU for 2B-7B VLMs; no physical phone/KVM emulator). Noted CPU-feasible alternative: training a tiny 1M-3M param UI-tree-to-action planner on Accessibility XML, or using API VLMs + local `adb`.
+
+## 2026-12-24 16:17 UTC
+- **Prompt:** "Forget model training how feasible it is for mobile to understand user req + its ability to do all !"
+- **Context:** Assessed mobile agent feasibility without training: ~80-90% feasible on Android via Cloud VLM + Accessibility Service/`adb`. Blockers for "do all": banking/2FA/biometrics/CAPTCHAs (OS-blocked), 1-3s/step latency, and iOS lockdown.

@@ -19,3 +19,7 @@
 ## 2026-12-24 16:17 UTC
 - **Prompt:** "Forget model training how feasible it is for mobile to understand user req + its ability to do all !"
 - **Context:** Assessed mobile agent feasibility without training: ~80-90% feasible on Android via Cloud VLM + Accessibility Service/`adb`. Blockers for "do all": banking/2FA/biometrics/CAPTCHAs (OS-blocked), 1-3s/step latency, and iOS lockdown.
+
+## 2026-12-24 16:18 UTC
+- **Prompt:** "Fullt telugu voice cloning 1 shot + pure expressive voice model built mutli chars ? Can we do !"
+- **Context:** Explained that training a 1-shot expressive multi-character Telugu voice cloning model from scratch is not feasible on this CPU-only VM (needs multi-GPU + huge Telugu audio dataset). Feasible path: build the multi-character Telugu script/emotion/audio pipeline here powered by Gemini API (voice replication/design) or pre-trained Indic TTS weights.

@@ -23,3 +23,7 @@
 ## 2026-12-24 16:18 UTC
 - **Prompt:** "Fullt telugu voice cloning 1 shot + pure expressive voice model built mutli chars ? Can we do !"
 - **Context:** Explained that training a 1-shot expressive multi-character Telugu voice cloning model from scratch is not feasible on this CPU-only VM (needs multi-GPU + huge Telugu audio dataset). Feasible path: build the multi-character Telugu script/emotion/audio pipeline here powered by Gemini API (voice replication/design) or pre-trained Indic TTS weights.
+
+## 2026-12-24 16:19 UTC
+- **Prompt:** "Exisiting data !? I want the end model very small + i can get u some 10 hrs of podcasts"
+- **Context:** Evaluated 10h Telugu podcast dataset: great for fine-tuning a tiny (~5M-15M params, 10-25 MB INT8/ONNX) speaker-specific TTS model. Data prep (VAD split, denoise, diarize, Telugu transcript) runs fast on this VM; training takes ~12-30h on CPU vs ~1-2h on a free T4 GPU.

@@ -11,3 +11,7 @@
 ## 2026-12-24 16:14 UTC
 - **Prompt:** "Can we store a model full weights in 1 img !"
 - **Context:** Explained lossless PNG weight packing: 1 RGBA pixel = 4 bytes = 1 `float32` (or 4 `int8`) weight. A 1024x1024 RGBA PNG holds ~1M `float32` (~4M `int8`) weights; 2048x2048 holds ~4.2M `float32` (~16.7M `int8`).
+
+## 2026-12-24 16:16 UTC
+- **Prompt:** "Y can't we fine-tune opensource model that can control our mobile ? Till to the end of each application?"
+- **Context:** Explained blockers for full mobile-control VLM fine-tuning in this VM (no GPU for 2B-7B VLMs; no physical phone/KVM emulator). Noted CPU-feasible alternative: training a tiny 1M-3M param UI-tree-to-action planner on Accessibility XML, or using API VLMs + local `adb`.

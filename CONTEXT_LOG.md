@@ -31,3 +31,7 @@
 ## 2026-12-24 16:20 UTC
 - **Prompt:** "I dn wanna create another one that exists already innmarket of open source. I wanna do something that can be pitched has subscribe or sell market I wanna sell it as prudct make it more saas"
 - **Context:** Pitched 3 differentiated, sellable SaaS product ideas (avoiding commodity open-source clones): (1) Vernacular/Telugu Podcast-to-Shorts + Expressive Dubbing SaaS, (2) Vernacular Voice-Note-to-CRM/WhatsApp Agent for Indian SMBs, (3) Offline Micro-Model-in-a-PNG Cartridge SaaS for games/edge apps.
+
+## 2026-12-25 07:22 UTC
+- **Prompt:** "Back to basics ! Wt modes of input output these models csn take all models I'm speaking possible"
+- **Context:** Summarized all possible AI model I/O modalities: Text, Audio/Speech, Image, Video, Structured/Time-Series, Actions/Control (UI/robotics/tools), and 3D/Spatial, plus Any-to-Any multimodal combinations.

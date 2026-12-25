@@ -43,3 +43,7 @@
 ## 2026-12-25 07:48 UTC
 - **Prompt:** "I wanna build a model such that it's gonna be mad shd be having either personal usecase or more that s impressive generalized something! I k that building something forsake of something is wrong i do have problems but they required large model way out of current consideration"
 - **Context:** Proposed 3 generalized, high-impact <5 MB / <5 ms models (Universal Tiny Intent/Entity Router, Tiny Personal/Stream Anomaly Predictor, Offline Mini-Embedder) and offered to decompose the user's "large-model" problems into tiny distilled/specialized pieces.
+
+## 2026-12-25 07:50 UTC
+- **Prompt:** "Proper my voice clone !! And something that can build long context visuals ! 2 d charc based or 3d ?"
+- **Context:** Recommended pairing a compact personal voice clone (~15 MB Piper/VITS ONNX or Gemini Voice Replication) with a **2D rigged character/SVG** (<5 MB, 60fps, infinite consistent context) or **lightweight 3D VRM/GLTF** (5-20 MB, Three.js) rather than heavy video diffusion.

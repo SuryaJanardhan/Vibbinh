@@ -52,3 +52,8 @@
 - **Prompts #1–#4:** Switched to 10-prompt batch logging/pushing; discussed Hybrid LLM Director + Tiny Niche Models, 2D SVG Cartoon Engine vs Video Diffusion, and tiny motion predictor.
 - **Prompts #5–#8:** Clarified tiny model role (Scene-to-SVG & Camera Director, <3 MB, ONNX/WASM + Python) and inspected `SuryaJanardhan/mayaChaya` (2D Kathputli Shorts Engine) to see how Auto-Choreographer + custom voice clone plug into it.
 - **Prompts #9–#10:** Researched Indic+English voice cloning (`ai4bharat/IndicF5`, `praxelhq/praxy`, Chatterbox+LoRA) and locked single-speaker custom fine-tuning path (Piper/VITS-tiny ~15 MB ONNX or IndicF5 LoRA on 30-60 min clean expressive audio of user's voice).
+
+## 2026-12-25 17:45 UTC (Batch: Prompts #11–#20)
+- **Prompts #11–#12:** Targeted ~5 MB INT8 single-speaker `TinyVoice` model; scaffolded `requirements.txt` and `voice_clone/` (`prep_data.py`, `model.py`, `train.py`, `export_int8.py`) and verified 5-step smoke train.
+- **Prompts #13–#16:** Covered `en+tel` data sourcing (Google AI Studio, Sarvam AI, Whisper, or reading script); created `data/recording_script.md` (22 expressive `en`/`tel`/`en+tel` lines).
+- **Prompts #17–#20:** Pulled user's `PTT-20261225-WA0030.opus` (210 KB) from git, installed `ffmpeg`, and converted to `data/raw/PTT-20261225-WA0030.wav` (98.67s, 22050 Hz mono).

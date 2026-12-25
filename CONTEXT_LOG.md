@@ -57,3 +57,7 @@
 - **Prompts #11–#12:** Targeted ~5 MB INT8 single-speaker `TinyVoice` model; scaffolded `requirements.txt` and `voice_clone/` (`prep_data.py`, `model.py`, `train.py`, `export_int8.py`) and verified 5-step smoke train.
 - **Prompts #13–#16:** Covered `en+tel` data sourcing (Google AI Studio, Sarvam AI, Whisper, or reading script); created `data/recording_script.md` (22 expressive `en`/`tel`/`en+tel` lines).
 - **Prompts #17–#20:** Pulled user's `PTT-20261225-WA0030.opus` (210 KB) from git, installed `ffmpeg`, and converted to `data/raw/PTT-20261225-WA0030.wav` (98.67s, 22050 Hz mono).
+
+## 2026-12-25 18:18 UTC (Batch: Prompts #21–#30)
+- **Prompts #21–#25:** Split `PTT-20261225-WA0030.wav` into 22 clips, verified `clip_14` with `faster-whisper`, wrote `data/processed/metadata.csv`, updated `train.py` for real log-mel training (60 epochs, loss 1.92->0.62), benchmarked `infer.py` (5.01 MB, 38 ms, RTF 0.25x), and pushed `dist/test_output.wav`.
+- **Prompts #26–#30:** Diagnosed 1.47s gibberish (toy from-scratch GRU on 1.5m audio lacks duration alignment); researched ~4-5 MB SOTA TTS (`Kitten-TTS-2 Pico`, `Inflect-Nano-v2`, `sanoTTS`); locked **Piper (VITS)** fine-tune on **30 min** clean `en+tel` audio + **IndicF5** for instant 1-shot test; gave 30-min dataset creation spec.

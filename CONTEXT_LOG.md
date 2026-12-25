@@ -47,3 +47,8 @@
 ## 2026-12-25 07:50 UTC
 - **Prompt:** "Proper my voice clone !! And something that can build long context visuals ! 2 d charc based or 3d ?"
 - **Context:** Recommended pairing a compact personal voice clone (~15 MB Piper/VITS ONNX or Gemini Voice Replication) with a **2D rigged character/SVG** (<5 MB, 60fps, infinite consistent context) or **lightweight 3D VRM/GLTF** (5-20 MB, Three.js) rather than heavy video diffusion.
+
+## 2026-12-25 10:13 UTC (Batch: Prompts #1–#10)
+- **Prompts #1–#4:** Switched to 10-prompt batch logging/pushing; discussed Hybrid LLM Director + Tiny Niche Models, 2D SVG Cartoon Engine vs Video Diffusion, and tiny motion predictor.
+- **Prompts #5–#8:** Clarified tiny model role (Scene-to-SVG & Camera Director, <3 MB, ONNX/WASM + Python) and inspected `SuryaJanardhan/mayaChaya` (2D Kathputli Shorts Engine) to see how Auto-Choreographer + custom voice clone plug into it.
+- **Prompts #9–#10:** Researched Indic+English voice cloning (`ai4bharat/IndicF5`, `praxelhq/praxy`, Chatterbox+LoRA) and locked single-speaker custom fine-tuning path (Piper/VITS-tiny ~15 MB ONNX or IndicF5 LoRA on 30-60 min clean expressive audio of user's voice).
